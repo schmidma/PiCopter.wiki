@@ -23,13 +23,18 @@
 
 **Die Standard Button-Belegung ist im Folgenden aufgelistet**
 Steuerkreuz: Kallibrierung Nicken/Rollen
-***
 
 LO/RO:       Kallibrierung Gieren
+
 RU:          Throttle (Gasweg)
+
 Select:      Kallibrierung der Sensoren (Immer nur in Nulllage ausführen)
+
 PS-Button:   Abbruchtaste
+
 Start:       Start-Button
+
 Viereck:     Accel/Gyro umschalten
+
 Joystick L:  Nicken/Rollen
 

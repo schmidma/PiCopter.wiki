@@ -29,3 +29,4 @@
 9. GY-80 mit einer Schraube oberhalb des Pis in der langen Schraubverbindung einschrauben
 10. LiPo einsetzen. Wichtig: Nicht anschließen!
 11. Signalkabel nach Schaltplan an Pi anschließen. BEC ist dabei das rote Kabel des ersten ESCs
+12. Rotoren montieren: Zwei mal im Urzeigersinn drehend, zwei mal dagegen

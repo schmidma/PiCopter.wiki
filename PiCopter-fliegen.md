@@ -22,6 +22,7 @@
 * Um das Fliegen abzubrechen und das Programm zu beenden Abbruchtaste drücken
 
 **Die Standard Button-Belegung ist im Folgenden aufgelistet**
+
 Steuerkreuz: Kallibrierung Nicken/Rollen
 
 LO/RO:       Kallibrierung Gieren

@@ -9,7 +9,7 @@
 * LiPo auf der unteren Verbindungsplatte mit Klettband befestigen und die Kontakte verbinden
 * ESCs piepen laut, Pi bootet (erkennbar an Aktivitätsleuchte)
 * Nach einiger Wartezeit SSH-Verbindung aufbauen
-* Die Dokumente liegen in /home/pi/picopter (Befehl cd /home/pi/picopter): Nun in der Konsole python3 picopter.py --debug eingeben (erfahrene Nutzer können --debug auch weglassen. Dies startet lediglich die grafische Oberfläche)
+* Die Dokumente liegen in /home/pi/picopter (Befehl `cd /home/pi/picopter`): Nun in der Konsole `python3 picopter.py --debug` eingeben (erfahrene Nutzer können --debug auch weglassen. Dies startet lediglich die grafische Oberfläche)
 * Die TUI-Übersicht zeigt nun folgendes:
     * Geschwindikeit der vier Motoren in %
     * Accel-Werte
@@ -23,6 +23,8 @@
 
 **Die Standard Button-Belegung ist im Folgenden aufgelistet**
 Steuerkreuz: Kallibrierung Nicken/Rollen
+***
+
 LO/RO:       Kallibrierung Gieren
 RU:          Throttle (Gasweg)
 Select:      Kallibrierung der Sensoren (Immer nur in Nulllage ausführen)
@@ -30,3 +32,4 @@ PS-Button:   Abbruchtaste
 Start:       Start-Button
 Viereck:     Accel/Gyro umschalten
 Joystick L:  Nicken/Rollen
+
